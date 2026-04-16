@@ -11,7 +11,7 @@ contract MyToken {
     mapping(address => uint) public balanceOf;
     mapping(address => mapping(address => uint)) public allowance;
 
-    function mint(address to, uint amount) public {
+    function mint(address to, uint amount) public virtual {
         balanceOf[to] += amount;
         totalSupply += amount;
     }

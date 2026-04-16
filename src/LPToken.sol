@@ -17,7 +17,7 @@ contract LPToken is MyToken {
         _;
     }
 
-    function mint(address to, uint amount) external onlyAMM {
+    function mint(address to, uint amount) public override onlyAMM {
         balanceOf[to] += amount;
         totalSupply += amount;
     }
